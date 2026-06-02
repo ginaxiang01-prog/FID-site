@@ -1,0 +1,9 @@
+
+## 本地预览
+
+直接双击 `index.html` 即可在浏览器打开。或用本地服务器：
+
+```bash
+# 任选其一
+python -m http.server 8080        # 然后访问 http://localhost:8080
+npx serve .
